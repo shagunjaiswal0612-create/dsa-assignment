@@ -1,0 +1,5 @@
+An Abstract Data Type (ADT) defines a data structure by its behavior (operations) rather than its implementation.
+
+A Stack ADT follows the LIFO (Last In, First Out) principle.
+
+Stack operations like push, pop, and peek are usually O(1) because they involve adding/removing elements at the end of a list without shifting other elements

@@ -1,0 +1,57 @@
+=== Part A: Stack ADT ===
+Stack after pushes: [10, 20, 30]
+Pop -> 30
+Peek -> 20
+Is Empty -> False
+
+=== Part B: Factorial & Fibonacci ===
+0! = 1
+1! = 1
+5! = 120
+10! = 3628800
+Fibonacci(5) naive = 5 calls = 15
+Fibonacci(5) memo = 5 calls = 9
+Fibonacci(10) naive = 55 calls = 177
+Fibonacci(10) memo = 55 calls = 11
+Fibonacci(20) naive = 6765 calls = 21891
+Fibonacci(20) memo = 6765 calls = 21
+Fibonacci(30) naive = 832040 calls = 2692537
+Fibonacci(30) memo = 832040 calls = 21
+
+=== Part C: Tower of Hanoi (N=3) ===
+Move disk 1 from A to C
+Move disk 2 from A to B
+Move disk 1 from C to B
+Move disk 3 from A to C
+Move disk 1 from B to A
+Move disk 2 from B to C
+Move disk 1 from A to C
+
+=== Part D: Recursive Binary Search ===
+Search 7 -> Result: 3
+  Checking middle index 3, value 7
+  Key 7 found at index 3
+Search 1 -> Result: 0
+  Checking middle index 3, value 7
+  Checking middle index 1, value 3
+  Checking middle index 0, value 1
+  Key 1 found at index 0
+Search 13 -> Result: 6
+  Checking middle index 3, value 7
+  Checking middle index 5, value 11
+  Checking middle index 6, value 13
+  Key 13 found at index 6
+Search 2 -> Result: -1
+  Checking middle index 3, value 7
+  Checking middle index 1, value 3
+  Checking middle index 0, value 1
+  Key 2 not found between indexes 1 and 0
+Search in empty list -> Result: -1
+
+=== Part E: Paradigm Reflection ===
+Binary Search is Divide & Conquer: splits array into halves each step.
+Fibonacci Memoized is Dynamic Programming: avoids repeated subproblem calculations.
+Tower of Hanoi uses Recursion: base case for 1 disk, recursive case for n-1 disks.
+Real-life Divide & Conquer: dictionary search.
+Real-life Dynamic Programming: trip planning with minimum cost.
+Real-life Greedy: coin change by picking largest denomination first.
